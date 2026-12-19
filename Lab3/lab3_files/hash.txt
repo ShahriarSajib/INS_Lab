@@ -1,0 +1,2 @@
+Some text to hash for Lab 3.
+Hashing is one-way and fixed-length.

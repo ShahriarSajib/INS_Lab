@@ -1,0 +1,3 @@
+Line one: this is a plain text file for the lab.
+Line two: symmetric encryption with OpenSSL.
+Line three: AES modes ECB, CBC, CFB and OFB.
