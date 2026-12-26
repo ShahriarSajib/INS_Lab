@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+Lab3/lab3_files/
+Lab4/lab4_files/
