@@ -3,7 +3,8 @@
 ## Structure
 - `Lab3/` — Symmetric Encryption & Hashing (OpenSSL + Python notebook)
 - `Lab4/` — Programming Symmetric & Asymmetric Crypto (PyCryptodome notebook)
-- `Lab5_Securing_Apache.ipynb` — Securing Apache Web Server (root CA, HTTPS, SNI) — **run in WSL/Ubuntu**
+- `Lab5/` — Securing Apache Web Server (root CA, HTTPS, SNI) — **run in WSL/Ubuntu**
+- `Lab6/` — Securing Apache Web Server (2): HTTP→HTTPS redirect, `.htpasswd` auth, MySQL auth — **run in WSL/Ubuntu after Lab 5**
 - `Lab_Manual_2/` — manual/checkpoint notebooks
 
 ## Python environment & kernel (WSL/Ubuntu)
@@ -57,3 +58,8 @@ Lab 5 needs `os.geteuid()`, `sudo`, `/etc/hosts`, Apache2 and Unix file permissi
 2. Select **Python (ins-lab)** as the kernel.
 3. Lab 3 / Lab 4 / `Lab_Manual_2`: `Kernel -> Restart & Run All`.
 4. Lab 5: run cell by cell and use the browser at Checkpoints 1–4.
+5. Lab 6: run cell by cell after Lab 5, entering your sudo password when cell 2 asks.
+   The defaults target `example.com` (`DOCROOT=/var/www/example.com/html`, both `:80` and `:443`
+   vhosts in `/etc/apache2/sites-enabled/example.com.conf`). Edit `DOMAIN`, `DOCROOT`,
+   `HTTP_CONF` and `SSL_CONF` in the Setup cell if your Lab 5 site differs.
+   Task 3 installs `mysql-server` and `libaprutil1-dbd-mysql`.
